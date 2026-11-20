@@ -5,6 +5,7 @@
   <div class="card" data-product-id="{{ p.id }}">
     <div class="thumb">{{ p|product_art }}</div>
     <h3>{{ p.name }}</h3>
+    <p class="desc">{{ p.desc }}</p>
     {% if p.options|length > 1 %}
       <select class="opt-select" aria-label="Choose size for {{ p.name }}">
         {% for o in p.options %}<option value="{{ loop.index0 }}" data-price="{{ o.price }}">{{ o.label }}</option>{% endfor %}

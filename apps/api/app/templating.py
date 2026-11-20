@@ -63,12 +63,22 @@ from . import order_status  # noqa: E402
 templates.env.globals["progress_map"] = order_status.PROGRESS
 templates.env.globals["cancellable"] = order_status.CUSTOMER_CAN_CANCEL_FROM
 
+from html import escape  # noqa: E402
+
 from markupsafe import Markup  # noqa: E402
 
 from . import illustrations  # noqa: E402
 
 
 def product_art(product: dict) -> Markup:
+    """A real photo when one is installed, otherwise the drawn illustration."""
+    image = product.get("image")
+    if image and (STATIC_DIR / "products" / image).is_file():
+        src = f"/static/products/{image}?v={templates.env.globals['asset_v']}"
+        return Markup(
+            f'<img class="art" src="{escape(src)}" alt="{escape(product["name"])}" '
+            'loading="lazy" decoding="async" width="380" height="285">'
+        )
     return Markup(illustrations.svg_for(product["id"], product["name"]))  # noqa: S704
 
 

@@ -10,6 +10,8 @@ PRODUCTS: list[dict] = [
         "name": "Local Rice",
         "cat": "Foodstuff",
         "emoji": "🍚",
+        "desc": "Home-grown rice, cleaned and sorted. Sold by the cup for jollof, fried or white rice.",
+        "image": "p1.jpg",
         "options": [
             {"label": "1 cup", "price": 400},
             {"label": "5 cups", "price": 1900},
@@ -22,6 +24,8 @@ PRODUCTS: list[dict] = [
         "name": "Semovita",
         "cat": "Foodstuff",
         "emoji": "🌾",
+        "desc": "Fine semolina flour that turns into a smooth, firm swallow. Sold by weight.",
+        "image": "p2.jpg",
         "options": [
             {"label": "1 kg", "price": 1100},
             {"label": "2 kg", "price": 2100},
@@ -34,6 +38,8 @@ PRODUCTS: list[dict] = [
         "name": "Garri (Ijebu)",
         "cat": "Foodstuff",
         "emoji": "🥣",
+        "desc": "Crisp, tangy Ijebu garri. Soak it with groundnut or turn it into eba.",
+        "image": "p3.jpg",
         "options": [
             {"label": "1 cup", "price": 300},
             {"label": "5 cups", "price": 1400},
@@ -46,6 +52,8 @@ PRODUCTS: list[dict] = [
         "name": "Beans (Oloyin)",
         "cat": "Foodstuff",
         "emoji": "🫘",
+        "desc": "Oloyin honey beans that cook soft and mash well for porridge or moi moi.",
+        "image": "p4.jpg",
         "options": [
             {"label": "1 cup", "price": 600},
             {"label": "5 cups", "price": 2800},
@@ -57,6 +65,8 @@ PRODUCTS: list[dict] = [
         "name": "Palm Oil",
         "cat": "Foodstuff",
         "emoji": "🛢️",
+        "desc": "Red palm oil pressed locally, for stews, soups and frying.",
+        "image": "p5.jpg",
         "options": [
             {"label": "1 cup", "price": 500},
             {"label": "½ litre", "price": 1000},
@@ -69,6 +79,8 @@ PRODUCTS: list[dict] = [
         "name": "Groundnut Oil",
         "cat": "Foodstuff",
         "emoji": "🫗",
+        "desc": "Light groundnut oil for frying and everyday cooking.",
+        "image": "p6.jpg",
         "options": [
             {"label": "1 cup", "price": 600},
             {"label": "½ litre", "price": 1150},
@@ -81,6 +93,8 @@ PRODUCTS: list[dict] = [
         "name": "Indomie Noodles",
         "cat": "Snacks",
         "emoji": "🍜",
+        "desc": "Instant noodles in singles, packs and cartons. Seasoning sachet included.",
+        "image": "p7.jpg",
         "options": [
             {"label": "Minimie (single)", "price": 150},
             {"label": "Minimie (pack of 10)", "price": 1400},
@@ -95,6 +109,8 @@ PRODUCTS: list[dict] = [
         "name": "Plantain Chips",
         "cat": "Snacks",
         "emoji": "🍌",
+        "desc": "Thin, crisp plantain chips, lightly salted and packed fresh.",
+        "image": "p8.jpg",
         "options": [
             {"label": "1 single", "price": 300},
             {"label": "3 singles", "price": 850},
@@ -107,6 +123,8 @@ PRODUCTS: list[dict] = [
         "name": "Chin Chin",
         "cat": "Snacks",
         "emoji": "🍪",
+        "desc": "Crunchy fried dough bites, the snack that never lasts long.",
+        "image": "p9.jpg",
         "options": [
             {"label": "200g", "price": 500},
             {"label": "500g", "price": 1200},
@@ -118,6 +136,8 @@ PRODUCTS: list[dict] = [
         "name": "Meat Pie",
         "cat": "Snacks",
         "emoji": "🥧",
+        "desc": "Shortcrust pastry filled with seasoned minced meat, potato and carrot.",
+        "image": "p10.jpg",
         "options": [
             {"label": "1 single", "price": 500},
             {"label": "4 singles", "price": 1900},
@@ -130,6 +150,8 @@ PRODUCTS: list[dict] = [
         "name": "Peak Milk",
         "cat": "Drinks & Dairy",
         "emoji": "🥛",
+        "desc": "Evaporated milk in a tin, for tea, pap and baking.",
+        "image": "p11.jpg",
         "options": [
             {"label": "1 sachet", "price": 200},
             {"label": "6 sachets", "price": 1150},
@@ -142,6 +164,8 @@ PRODUCTS: list[dict] = [
         "name": "Bottled Water",
         "cat": "Drinks & Dairy",
         "emoji": "💧",
+        "desc": "Sealed bottled water, sold by the bottle or the pack.",
+        "image": "p12.jpg",
         "options": [
             {"label": "1 bottle", "price": 150},
             {"label": "6 bottles", "price": 850},
@@ -154,6 +178,8 @@ PRODUCTS: list[dict] = [
         "name": "Coca-Cola",
         "cat": "Drinks & Dairy",
         "emoji": "🥤",
+        "desc": "Coca-Cola in the classic glass bottle, delivered chilled.",
+        "image": "p13.jpg",
         "options": [
             {"label": "1 plastic", "price": 450},
             {"label": "6 plastics", "price": 2400},
@@ -166,6 +192,8 @@ PRODUCTS: list[dict] = [
         "name": "Fresh Yoghurt",
         "cat": "Drinks & Dairy",
         "emoji": "🧴",
+        "desc": "Thick, chilled yoghurt in a sealed cup.",
+        "image": "p14.jpg",
         "options": [
             {"label": "250ml", "price": 700},
             {"label": "500ml", "price": 1300},
@@ -177,6 +205,8 @@ PRODUCTS: list[dict] = [
         "name": "Fresh Tomatoes",
         "cat": "Fresh Produce",
         "emoji": "🍅",
+        "desc": "Ripe market tomatoes, sold by weight or by the basket.",
+        "image": "p15.jpg",
         "options": [
             {"label": "Small basket", "price": 3500},
             {"label": "Medium basket", "price": 6500},
@@ -188,6 +218,8 @@ PRODUCTS: list[dict] = [
         "name": "Onions",
         "cat": "Fresh Produce",
         "emoji": "🧅",
+        "desc": "Dry red onions that keep well and start most stews.",
+        "image": "p16.jpg",
         "options": [
             {"label": "1 kg", "price": 1000},
             {"label": "2 kg", "price": 1900},
@@ -199,6 +231,8 @@ PRODUCTS: list[dict] = [
         "name": "Yam Tubers",
         "cat": "Fresh Produce",
         "emoji": "🍠",
+        "desc": "Fresh white yam tubers, sold whole or by size.",
+        "image": "p17.jpg",
         "options": [
             {"label": "1 tuber", "price": 1600},
             {"label": "2 tubers", "price": 3000},
@@ -211,6 +245,8 @@ PRODUCTS: list[dict] = [
         "name": "Fresh Pepper Mix",
         "cat": "Fresh Produce",
         "emoji": "🌶️",
+        "desc": "Blended scotch bonnet and onion, ready for the pot.",
+        "image": "p18.jpg",
         "options": [
             {"label": "250g", "price": 600},
             {"label": "500g", "price": 1100},
@@ -222,6 +258,8 @@ PRODUCTS: list[dict] = [
         "name": "Dish Soap",
         "cat": "Household",
         "emoji": "🧴",
+        "desc": "Washing-up liquid for plates and pots, in a handy bottle.",
+        "image": "p19.jpg",
         "options": [
             {"label": "250ml", "price": 550},
             {"label": "500ml", "price": 950},
@@ -233,6 +271,8 @@ PRODUCTS: list[dict] = [
         "name": "Toilet Rolls",
         "cat": "Household",
         "emoji": "🧻",
+        "desc": "Soft toilet rolls, sold in packs for the whole house.",
+        "image": "p20.jpg",
         "options": [
             {"label": "1 roll", "price": 250},
             {"label": "Pack of 4", "price": 950},
@@ -245,6 +285,8 @@ PRODUCTS: list[dict] = [
         "name": "Detergent Powder",
         "cat": "Household",
         "emoji": "🧺",
+        "desc": "Washing powder for hand wash and machine, in sachets or tubs.",
+        "image": "p21.jpg",
         "options": [
             {"label": "1 sachet", "price": 150},
             {"label": "6 sachets", "price": 850},
@@ -257,6 +299,8 @@ PRODUCTS: list[dict] = [
         "name": "Insecticide Spray",
         "cat": "Household",
         "emoji": "🦟",
+        "desc": "Aerosol spray for mosquitoes and cockroaches at home.",
+        "image": "p22.jpg",
         "options": [
             {"label": "300ml", "price": 1400},
             {"label": "600ml", "price": 2600},
@@ -268,6 +312,8 @@ PRODUCTS: list[dict] = [
         "name": "Bread",
         "cat": "Bakery",
         "emoji": "🍞",
+        "desc": "Soft, freshly baked bread, delivered the same day.",
+        "image": "p23.jpg",
         "options": [
             {"label": "Small loaf", "price": 1000},
             {"label": "Medium loaf", "price": 1600},
@@ -280,6 +326,8 @@ PRODUCTS: list[dict] = [
         "name": "Climax Energy Drink",
         "cat": "Drinks & Dairy",
         "emoji": "⚡",
+        "desc": "Chilled energy drink in a bottle, for a quick lift.",
+        "image": "p24.jpg",
         "options": [
             {"label": "1 bottle", "price": 400},
             {"label": "6 bottles", "price": 2300},
@@ -292,6 +340,8 @@ PRODUCTS: list[dict] = [
         "name": "Pepsi",
         "cat": "Drinks & Dairy",
         "emoji": "🥤",
+        "desc": "Pepsi, sold per bottle or by the pack, always cold.",
+        "image": "p25.jpg",
         "options": [
             {"label": "1 plastic", "price": 450},
             {"label": "6 plastics", "price": 2400},
@@ -304,6 +354,8 @@ PRODUCTS: list[dict] = [
         "name": "Malt",
         "cat": "Drinks & Dairy",
         "emoji": "🍺",
+        "desc": "Non-alcoholic malt drink, best served cold.",
+        "image": "p26.jpg",
         "options": [
             {"label": "1 bottle", "price": 500},
             {"label": "6 bottles", "price": 2800},
@@ -316,6 +368,8 @@ PRODUCTS: list[dict] = [
         "name": "Dudu (Milky Drink)",
         "cat": "Drinks & Dairy",
         "emoji": "🥛",
+        "desc": "Chilled milky drink in a bottle, sweet and filling.",
+        "image": "p27.jpg",
         "options": [
             {"label": "1 bottle", "price": 300},
             {"label": "6 bottles", "price": 1700},
@@ -328,6 +382,8 @@ PRODUCTS: list[dict] = [
         "name": "Perfumes",
         "cat": "Beauty & Personal Care",
         "emoji": "🌸",
+        "desc": "Assorted perfume bottles. Ask us what is in stock today.",
+        "image": "p28.jpg",
         "options": [
             {"label": "Body spray 150ml", "price": 3500},
             {"label": "Body spray 250ml", "price": 5000},
