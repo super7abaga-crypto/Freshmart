@@ -1,4 +1,4 @@
-"""Freshmart (Okwuii's Grocery Store, OGS) backend: FastAPI port of the Express server."""
+"""Okwii's Grocery Store (OGS) backend: FastAPI."""
 
 from __future__ import annotations
 
@@ -11,7 +11,6 @@ from fastapi.staticfiles import StaticFiles
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from . import config, db
-from .routes import admin_backup as admin_backup_routes
 from .routes import auth as auth_routes
 from .routes import orders as order_routes
 from .routes import products as product_routes
@@ -24,12 +23,16 @@ from .templating import templates
 async def lifespan(app: FastAPI):
     await db.init()
     mode = "Postgres" if config.USE_POSTGRES else "local JSON file"
-    print(f"Okwuii's Grocery Store backend (Python) running, data store: {mode}")
+    print(f"Okwii's Grocery Store backend (Python) running, data store: {mode}")
     yield
 
 
 app = FastAPI(
-    title="Freshmart API", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None
+    title="Okwii's Grocery Store API",
+    lifespan=lifespan,
+    docs_url=None,
+    redoc_url=None,
+    openapi_url=None,
 )
 
 
@@ -125,7 +128,6 @@ async def security_headers(request: Request, call_next):
     return resp
 
 
-app.include_router(admin_backup_routes.router, prefix="/api/admin")
 app.include_router(auth_routes.router, prefix="/api/auth")
 app.include_router(product_routes.router, prefix="/api/products")
 app.include_router(order_routes.router, prefix="/api/orders")
