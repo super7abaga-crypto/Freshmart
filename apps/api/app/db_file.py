@@ -48,6 +48,11 @@ async def get_user_by_email(email: str):
         return _read()["users"].get(email)
 
 
+async def list_users():
+    with _lock:
+        return list(_read()["users"].values())
+
+
 async def save_user(user: dict) -> None:
     with _lock:
         data = _read()

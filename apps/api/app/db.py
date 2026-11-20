@@ -16,6 +16,7 @@ else:
 
 init = _impl.init
 get_user_by_email = _impl.get_user_by_email
+list_users = _impl.list_users
 save_user = _impl.save_user
 create_user = _impl.create_user
 get_orders_for_user = _impl.get_orders_for_user

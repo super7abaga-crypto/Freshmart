@@ -73,6 +73,12 @@ async def get_user_by_email(email: str):
         return _user(await c.fetchrow("SELECT * FROM users WHERE email=$1", email))
 
 
+async def list_users():
+    async with _pool.acquire() as c:
+        rows = await c.fetch("SELECT * FROM users ORDER BY email")
+    return [_user(r) for r in rows]
+
+
 async def save_user(user: dict) -> None:
     async with _pool.acquire() as c:
         await c.execute(

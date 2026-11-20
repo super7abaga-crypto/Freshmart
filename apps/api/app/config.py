@@ -39,6 +39,9 @@ COOKIE_NAME = "fm_token"
 TOKEN_TTL_SECONDS = 30 * 24 * 60 * 60
 COOKIE_SECURE = IS_PRODUCTION
 
+# One-off, read-only export token. Unset = the backup endpoint refuses every call.
+BACKUP_TOKEN = os.environ.get("BACKUP_TOKEN", "").strip()
+
 # Store SMS. Leave SMS_PROVIDER empty to keep the demo inbox only; set all four
 # values to text every new order to the shop phone (see app/sms.py).
 SMS_PROVIDER = os.environ.get("SMS_PROVIDER", "").strip().lower()
