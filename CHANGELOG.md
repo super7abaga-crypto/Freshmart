@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-11 — Interactive 3D products on every catalogue card
+
+- All 28 products now carry a real binary glTF model, drawn on the product card itself by a single
+  shared WebGL renderer that scissors one viewport per card, and in a larger viewer opened from the
+  card's 3D badge. Dragging turns a model through a full circle, two fingers pinch to zoom, `R`
+  resets, Escape closes. Add to cart, search, category filters, cart totals and checkout are the
+  existing ones, untouched.
+- Ported from `melodexs/Freshmart` PR #39 and adapted to this app: the badge is anchored in `.thumb`,
+  the loader re-marks after every HTMX catalogue swap, and `asset_v` now hashes the new CSS and loader
+  so a deploy cannot serve a stale file. No product, price, stock, cart, checkout, payment, database or
+  environment change.
+- Tests: `apps/web/tests/product3d.test.mjs` (28) checks the manifest against this app's own
+  `products.py`, every model file's glTF header and geometry, the card viewport maths, the slot
+  budget and the rotation/zoom policy.
+
 ## Store polish and real SMS
 
 ### Storefront

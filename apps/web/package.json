@@ -4,12 +4,15 @@
   "version": "1.0.0",
   "description": "Freshmart storefront. TypeScript for the small client-side parts; pages are rendered by the API (Jinja + HTMX).",
   "scripts": {
-    "build": "tsc --noEmit && esbuild src/main.ts --bundle --minify --target=es2020 --outfile=static/js/main.js",
+    "build": "tsc --noEmit && esbuild src/main.ts --bundle --minify --target=es2020 --outfile=static/js/main.js && esbuild src/product3d.ts --bundle --minify --target=es2020 --format=iife --global-name=FreshmartProduct3D --outfile=static/js/product3d.js",
     "typecheck": "tsc --noEmit",
-    "watch": "esbuild src/main.ts --bundle --target=es2020 --outfile=static/js/main.js --watch"
+    "watch": "esbuild src/main.ts --bundle --target=es2020 --outfile=static/js/main.js --watch",
+    "models": "node scripts/build-product-models.mjs"
   },
   "devDependencies": {
+    "@types/three": "^0.187.0",
     "esbuild": "0.24.2",
+    "three": "^0.187.0",
     "typescript": "5.6.3"
   }
 }
