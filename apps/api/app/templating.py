@@ -27,7 +27,13 @@ def asset_version() -> str:
     """
     digest = hashlib.sha256()  # noqa: S324 - a cache key, not a security control
     seen = False
-    for rel in ("js/main.js", "styles.css", "vendor/htmx.min.js"):
+    for rel in (
+        "js/main.js",
+        "styles.css",
+        "vendor/htmx.min.js",
+        "js/product3d-loader.js",
+        "product3d.css",
+    ):
         try:
             digest.update((STATIC_DIR / rel).read_bytes())
             seen = True
